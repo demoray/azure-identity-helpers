@@ -4,7 +4,6 @@ categories = ["api-bindings"]
 description = "Unofficial suite of helpers to expand on the use of azure-identity"
 documentation = "https://docs.rs/azure-identity-helpers"
 edition = "2024"
-homepage = "https://github.com/demoray/azure-identity-helpers"
 keywords = ["azure"]
 license = "MIT"
 name = "azure-identity-helpers"
